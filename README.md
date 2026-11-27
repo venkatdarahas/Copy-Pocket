@@ -51,3 +51,60 @@ Copy-Pocket/
 ├── platformio.ini
 ├── README.md
 └── LICENSE
+```
+
+# Setup & Installation
+Requirements:
+1. Raspberry pi pico 2W
+2. 128x64 OLED display
+3. 5 push buttons
+4. Windows computer
+5. USB data cable
+6. Visual Studio Code
+7. PlatformIO IDE extension
+
+**1. Clone the repository**
+    
+  git clone https://github.com/YOUR_USERNAME/copy-pocket.git
+
+  Open the downloaded project folder in Visual Studio Code.
+
+**2.Build and upload the firmware**
+
+1.Install the PlatformIO IDE extension in VS Code.
+
+2.Connect the Raspberry Pi Pico 2 W to your computer.
+
+3.Open the project in VS Code.
+
+4.Allow PlatformIO to install the required dependencies.
+
+5.Click Upload in the PlatformIO toolbar to compile and upload the firmware.
+
+**3.Connect the hardware**
+
+Connect OLED display, and the five pushbuttons to the Pico 2W according to the wiring provided in this repository.
+
+**4.Run the Windows Helper**
+
+This helps your laptop share information about the clipboard to the raspberry pi pico.
+
+Open Powershell in the project directory and execute:
+
+powershell.exe -NoProfile -ExecutionPolicy Bypass -STA -File ".\data\CopyPocket.ps1"
+
+If your Pico is connected to a different COM port, update the COM port in CopyPocket.ps1 accordingly.
+
+**5.Using CopyPocket**
+
+Once the firmware is uploaded and the Windows helper is running:
+
+1. Copy some text on your computer.
+
+2. Hold one of the 1-4 buttons for around 2 seconds to save the clipboard into that slot
+
+3. Short press buttons 1-4 to retrieve and recall the particular slot.
+
+4. Press button 5 to paste t he selected slot into the focused text field.
+
+**THE WINDOWS HELPER MUST REMAIN RUNNING WHILE YOU USE COPY POCKET.**
