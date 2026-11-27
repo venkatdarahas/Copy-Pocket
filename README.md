@@ -64,6 +64,8 @@ Requirements:
 7. PlatformIO IDE extension
 
 **1. Clone the repository**
+
+  clone the repository using command:
     
   git clone https://github.com/YOUR_USERNAME/copy-pocket.git
 
