@@ -23,7 +23,7 @@ Status: The screen displays messages to help me know what the device is doing.
 The clipboard slots are saved in the computer's windows Helper Program's memory
 
 
-# Hardware Used:
+# BOM:
 1. Raspberry Pico 2W
 2. SSD1306 128×64 OLED display
 3. 5 Pushbuttons
@@ -67,7 +67,7 @@ Requirements:
 
   clone the repository using command:
     
-  git clone https://github.com/YOUR_USERNAME/copy-pocket.git
+  git clone https://github.com/venkatdarahas/Copy-Pocket.git
 
   Open the downloaded project folder in Visual Studio Code.
 
@@ -107,7 +107,7 @@ Once the firmware is uploaded and the Windows helper is running:
 
 3. Short press buttons 1-4 to retrieve and recall the particular slot.
 
-4. Press button 5 to paste t he selected slot into the focused text field.
+4. Press button 5 to paste the selected slot into the focused text field.
 
 **THE WINDOWS HELPER MUST REMAIN RUNNING WHILE YOU USE COPY POCKET.**
 
