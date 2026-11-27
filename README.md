@@ -107,6 +107,10 @@ Once the firmware is uploaded and the Windows helper is running:
 
 3. Short press buttons 1-4 to retrieve and recall the particular slot.
 
+
+<img width="566" height="492" alt="image" src="https://github.com/user-attachments/assets/7aba37c5-2d68-4f95-a273-69c055450a32" />
+
+
 4. Press button 5 to paste t he selected slot into the focused text field.
 
 **THE WINDOWS HELPER MUST REMAIN RUNNING WHILE YOU USE COPY POCKET.**
