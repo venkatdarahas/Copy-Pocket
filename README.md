@@ -93,7 +93,7 @@ This helps your laptop share information about the clipboard to the raspberry pi
 
 Open Powershell in the project directory and execute:
 
-powershell.exe -NoProfile -ExecutionPolicy Bypass -STA -File ".\data\CopyPocket.ps1"
+powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\data\CopyPocket.ps1
 
 If your Pico is connected to a different COM port, update the COM port in CopyPocket.ps1 accordingly.
 
