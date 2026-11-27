@@ -39,3 +39,15 @@ The Copy Pocket currently does not use any custom PCB, or a 3D printed body of a
 **WIRING DIAGRAM**
 
 <img width="765" height="642" alt="image" src="https://github.com/user-attachments/assets/a6667a8f-7aa2-4dc4-a7b0-6ebd302c3a4b" />
+
+## Repository Structure
+
+```text
+Copy-Pocket/
+├── src/
+│   └── main.cpp
+├── data/
+│   └── CopyPocket.ps1
+├── platformio.ini
+├── README.md
+└── LICENSE
