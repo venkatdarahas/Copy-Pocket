@@ -8,7 +8,7 @@ Copy Pocket allows users to save the copied pieces of text from their computer's
 
 
 
-**Features:**
+# Features:
 
 Save: Hold one of the first four buttons to save the current clipboard contents into that slot.
 
@@ -22,3 +22,20 @@ Status: The screen displays messages to help me know what the device is doing.
 
 The clipboard slots are saved in the computer's windows Helper Program's memory
 
+
+# Hardware Used:
+1. Raspberry Pico 2W
+2. SSD1306 128×64 OLED display
+3. 5 Pushbuttons
+4. Breadboard & jumper wires
+
+
+<img width="1177" height="722" alt="image" src="https://github.com/user-attachments/assets/da141a74-bd4b-46b9-b689-ed5462d0247b" />
+
+
+# Hardware Overview:
+The Copy Pocket currently does not use any custom PCB, or a 3D printed body of any kind. It is currently a breadboard prototype connected with jumper wires.
+
+**WIRING DIAGRAM**
+
+<img width="765" height="642" alt="image" src="https://github.com/user-attachments/assets/a6667a8f-7aa2-4dc4-a7b0-6ebd302c3a4b" />
